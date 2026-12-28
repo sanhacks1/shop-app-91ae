@@ -1,1 +1,1 @@
-echo "build of the team"
+echo "code of sanhacks1 runs as $(id -un)"
